@@ -1,0 +1,7 @@
+# Local upstream reference repositories (managed via upstream.json)
+upstream/
+
+# OS / Editor
+.DS_Store
+*.swp
+*~

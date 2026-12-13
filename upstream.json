@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "workspace_dir": "upstream",
+  "sources": [
+    {
+      "id": "fpil",
+      "repo": "https://github.com/leanprover/fp-lean.git",
+      "dir": "fp-lean",
+      "converter": "converters/verso2quarto",
+      "output": "books/functional-programming-in-lean"
+    },
+    {
+      "id": "fpil-zh",
+      "repo": "https://github.com/Lean-zh/fp-lean-zh.git",
+      "dir": "fp-lean-zh",
+      "converter": "converters/verso2quarto",
+      "output": "books/functional-programming-in-lean-zh"
+    },
+    {
+      "id": "tpil4",
+      "repo": "https://github.com/leanprover/theorem_proving_in_lean4.git",
+      "dir": "theorem_proving_in_lean4",
+      "converter": "converters/verso2quarto",
+      "output": "books/theorem-proving-in-lean4"
+    },
+    {
+      "id": "tpil4-zh",
+      "repo": "https://github.com/Lean-zh/tp-lean-zh.git",
+      "dir": "tp-lean-zh",
+      "converter": "converters/verso2quarto",
+      "output": "books/theorem-proving-in-lean4-zh"
+    },
+    {
+      "id": "lean-reference-manual",
+      "repo": "https://github.com/leanprover/reference-manual.git",
+      "dir": "reference-manual",
+      "converter": "converters/verso2quarto",
+      "output": "books/lean-reference-manual"
+    },
+    {
+      "id": "metaprogramming",
+      "repo": "https://github.com/leanprover-community/lean4-metaprogramming-book.git",
+      "dir": "lean4-metaprogramming-book",
+      "converter": "converters/mdbook2quarto",
+      "output": "books/lean4-metaprogramming-book"
+    },
+    {
+      "id": "mil",
+      "repo": "https://github.com/avigad/mathematics_in_lean_source.git",
+      "dir": "mathematics_in_lean_source",
+      "converter": "converters/sphinx2quarto",
+      "output": "books/mathematics-in-lean"
+    },
+    {
+      "id": "mil-zh",
+      "repo": "https://github.com/Lean-zh/math-in-lean-zh.git",
+      "dir": "math-in-lean-zh",
+      "converter": "converters/sphinx2quarto",
+      "output": "books/mathematics-in-lean-zh"
+    }
+  ]
+}

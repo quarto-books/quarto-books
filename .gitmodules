@@ -1,0 +1,33 @@
+[submodule "converters/mdbook2quarto"]
+	path = converters/mdbook2quarto
+	url = git@github.com:quarto-books/mdbook2quarto.git
+[submodule "converters/sphinx2quarto"]
+	path = converters/sphinx2quarto
+	url = git@github.com:quarto-books/sphinx2quarto.git
+[submodule "converters/verso2quarto"]
+	path = converters/verso2quarto
+	url = git@github.com:quarto-books/verso2quarto.git
+[submodule "books/functional-programming-in-lean"]
+	path = books/functional-programming-in-lean
+	url = git@github.com:quarto-books/functional-programming-in-lean.git
+[submodule "books/functional-programming-in-lean-zh"]
+	path = books/functional-programming-in-lean-zh
+	url = git@github.com:quarto-books/functional-programming-in-lean-zh.git
+[submodule "books/lean4-metaprogramming-book"]
+	path = books/lean4-metaprogramming-book
+	url = git@github.com:quarto-books/lean4-metaprogramming-book.git
+[submodule "books/lean-reference-manual"]
+	path = books/lean-reference-manual
+	url = git@github.com:quarto-books/lean-reference-manual.git
+[submodule "books/mathematics-in-lean"]
+	path = books/mathematics-in-lean
+	url = git@github.com:quarto-books/mathematics-in-lean.git
+[submodule "books/mathematics-in-lean-zh"]
+	path = books/mathematics-in-lean-zh
+	url = git@github.com:quarto-books/mathematics-in-lean-zh.git
+[submodule "books/theorem-proving-in-lean4"]
+	path = books/theorem-proving-in-lean4
+	url = git@github.com:quarto-books/theorem-proving-in-lean4.git
+[submodule "books/theorem-proving-in-lean4-zh"]
+	path = books/theorem-proving-in-lean4-zh
+	url = git@github.com:quarto-books/theorem-proving-in-lean4-zh.git
